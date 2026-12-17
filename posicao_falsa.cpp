@@ -5,7 +5,8 @@
 using namespace std;
 
 double funcao (double x){
-    return -exp(x)/2 + 2*cos(x);
+    return x*x*x - x - 2;
+    //return -exp(x)/2 + 2*cos(x);
 }
 
 int main (){

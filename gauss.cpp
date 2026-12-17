@@ -121,7 +121,7 @@ vector<vector<double>>m(n, vector<double>(n));
 //criar vetor b
 vector<double>B(n);
 
-//cria vetor x
+//cria vetor x das soluca
 vector<double>x(n);
 
 //colcoa os elementos
